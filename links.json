@@ -124,7 +124,7 @@
     },
     {
       "title": "FG Process Order Execution",
-      "url": "https://ssrs_prd.rootp.dbaas.sdi.pmi/prd/report/preporo/pmrofrs/FGHS/FG%20Process%20Order%20Execution",
+      "url": "https://ssrs_prd.rootpedg.2022.dbaas.sdi.pmi/prd/report/preporo/pmrofrs/FGHS/FG%20Process%20Order%20Execution",
       "image": "img/reports.png",
       "alt": "FG Reports"
     },
