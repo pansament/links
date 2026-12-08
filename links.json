@@ -170,6 +170,12 @@
       "image": "img/pmro_red.svg",
       "alt": "Rejectii Cantar"
     }
+    {
+      "title": "Udemy",
+      "url": "https://pmi.udemy.com/organization/home/",
+      "image": "img/UdemyPM.png",
+      "alt": "Udemy"
+    }
   ]
 
 }
